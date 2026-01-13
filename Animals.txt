@@ -1,0 +1,9 @@
+Dog
+Cat
+Tiger
+Elephant
+Giraffe
+Fish
+Seal
+Walrus
+Frog
