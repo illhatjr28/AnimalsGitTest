@@ -7,3 +7,7 @@ Fish
 Seal
 Walrus
 Frog
+Lion
+Parrot
+Kangaroo
+Rhino
